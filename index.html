@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Melao — Postres Caseros de Autor</title>
+    <meta name="description" content="Descubre nuestros deliciosos postres artesanales de herencia cubana horneados diariamente con amor. Chocoflan, budines glaseados y repostería premium para tus momentos especiales.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo-wrapper">
+                <img src="images/logo_melao.jpg" alt="Melao Artesanal Cubano Dulcería" class="logo-img">
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#inicio" class="nav-link active">Inicio</a>
+                <a href="#filosofia" class="nav-link">Historia</a>
+                <a href="#menu" class="nav-link">Nuestros Postres</a>
+                <a href="#testimonios" class="nav-link">Experiencias</a>
+                <a href="#contacto" class="nav-link">Contacto</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="cart-btn" id="cart-toggle-btn" aria-label="Ver carrito de compras">
+                    <i class="fa-solid fa-basket-shopping"></i>
+                    <span class="cart-badge" id="cart-count">0</span>
+                </button>
+                <a href="#menu" class="btn-primary-sm">Pedir Ahora</a>
+                <button class="menu-mobile-toggle" id="menu-mobile-toggle" aria-label="Abrir menú">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Menu -->
+    <div class="mobile-nav" id="mobile-nav">
+        <a href="#inicio" class="mobile-nav-link">Inicio</a>
+        <a href="#filosofia" class="mobile-nav-link">Historia</a>
+        <a href="#menu" class="mobile-nav-link">Nuestros Postres</a>
+        <a href="#testimonios" class="mobile-nav-link">Experiencias</a>
+        <a href="#contacto" class="mobile-nav-link">Contacto</a>
+        <a href="#menu" class="btn-primary mobile-cta">Pedir Ahora</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content-wrapper">
+            <div class="hero-text animate-fade-in">
+                <span class="hero-subtitle">Repostería Artesanal Premium</span>
+                <h1 class="hero-title">El arte de hornear con el alma.</h1>
+                <p class="hero-description">Texturas cremosas, bizcochos húmedos y el dulce perfecto de nuestro caramelo casero. Un homenaje diario a las recetas que trascienden generaciones.</p>
+                <div class="hero-actions">
+                    <a href="#menu" class="btn-primary">Explorar Menú</a>
+                    <a href="#filosofia" class="btn-secondary">Nuestra Historia</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span class="scroll-text">Desliza para saborear</span>
+            <i class="fa-solid fa-chevron-down animate-bounce"></i>
+        </div>
+    </section>
+
+    <!-- Nuestra Filosofía -->
+    <section id="filosofia" class="filosofia-section">
+        <div class="section-container">
+            <div class="filosofia-grid">
+                <div class="filosofia-img-container reveal-left">
+                    <img src="images/porcion_flan.jpg" alt="Flan casero suave y bañado en caramelo dorado" class="filosofia-img">
+                    <div class="img-badge">
+                        <span class="badge-num">100%</span>
+                        <span class="badge-text">Natural & Casero</span>
+                    </div>
+                </div>
+                <div class="filosofia-text reveal-right">
+                    <span class="section-tagline">El Secreto del Buen Dulce</span>
+                    <h2 class="section-title">El punto exacto de la caña.</h2>
+                    <p class="section-desc">En <strong>Melao</strong>, no hacemos postres en masa. Cada chocoflan, budín y flan es horneado individualmente a fuego lento, respetando el baño maría tradicional y utilizando únicamente huevos de campo, vainilla fresca en vaina y caramelo de azúcar de caña tostado a mano para lograr el 'melao' perfecto.</p>
+                    
+                    <div class="features-list">
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fa-solid fa-cookie-bite"></i></div>
+                            <div>
+                                <h4 class="feature-title">Horneado Diario</h4>
+                                <p class="feature-text">Recibe tu postre recién salido del horno, con la frescura intacta.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fa-solid fa-seedling"></i></div>
+                            <div>
+                                <h4 class="feature-title">Sin Conservantes</h4>
+                                <p class="feature-text">Libre de aditivos artificiales. El sabor real que te transporta a casa.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catálogo de Postres -->
+    <section id="menu" class="menu-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tagline">Tentaciones Especiales</span>
+                <h2 class="section-title">Nuestra Selección de Temporada</h2>
+                <p class="section-subtitle">Haz tu pedido hoy y recíbelo en tu puerta mañana. Cada postre rinde de 8 a 10 porciones generosas.</p>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Chocoflan Imperial -->
+                <div class="menu-card reveal-up">
+                    <div class="menu-card-img-wrapper">
+                        <img src="images/chocoflan_entero.jpg" alt="Chocoflan Imperial" class="menu-card-img">
+                        <span class="menu-card-price">$25.00</span>
+                    </div>
+                    <div class="menu-card-content">
+                        <h3 class="menu-item-title">Chocoflan Imperial</h3>
+                        <p class="menu-item-desc">El matrimonio perfecto entre un pastel húmedo de chocolate oscuro y un flan cremoso de vainilla real, bañado en melao fluido.</p>
+                        <div class="menu-card-footer">
+                            <span class="item-specs"><i class="fa-solid fa-users"></i> 8-10 Porciones</span>
+                            <button class="btn-card-order add-to-cart-btn" data-id="chocoflan" data-name="Chocoflan Imperial" data-price="25.00">
+                                <i class="fa-solid fa-plus"></i> Agregar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Caceñiga -->
+                <div class="menu-card reveal-up" style="animation-delay: 0.1s;">
+                    <div class="menu-card-img-wrapper">
+                        <img src="images/budin_naranja.jpg" alt="Caceñiga" class="menu-card-img">
+                        <span class="menu-card-price">$15.00</span>
+                    </div>
+                    <div class="menu-card-content">
+                        <h3 class="menu-item-title">Caceñiga (Budín)</h3>
+                        <p class="menu-item-desc">El tradicional panqué cítrico y húmedo de naranja de nuestra repostería familiar, perfumado con ralladura fresca y glaseado cristalino.</p>
+                        <div class="menu-card-footer">
+                            <span class="item-specs"><i class="fa-solid fa-users"></i> 6-8 Porciones</span>
+                            <button class="btn-card-order add-to-cart-btn" data-id="caceniga" data-name="Caceñiga (Budín)" data-price="15.00">
+                                <i class="fa-solid fa-plus"></i> Agregar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fresaflan Velvet -->
+                <div class="menu-card reveal-up" style="animation-delay: 0.2s;">
+                    <div class="menu-card-img-wrapper">
+                        <img src="images/flan_fresa.jpg" alt="Fresaflan Velvet" class="menu-card-img">
+                        <span class="menu-card-price">$25.00</span>
+                    </div>
+                    <div class="menu-card-content">
+                        <h3 class="menu-item-title">Fresaflan Velvet</h3>
+                        <p class="menu-item-desc">Nuestra creación insignia. Un flan cremoso de dos tonos: base de fresas silvestres y cubierta clásica de vainilla con melao.</p>
+                        <div class="menu-card-footer">
+                            <span class="item-specs"><i class="fa-solid fa-users"></i> 8-10 Porciones</span>
+                            <button class="btn-card-order add-to-cart-btn" data-id="fresaflan" data-name="Fresaflan Velvet" data-price="25.00">
+                                <i class="fa-solid fa-plus"></i> Agregar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pudín Especial -->
+                <div class="menu-card reveal-up" style="animation-delay: 0.3s;">
+                    <div class="menu-card-img-wrapper">
+                        <img src="images/pudin_opciones.jpg" alt="Pudín Especial" class="menu-card-img">
+                        <span class="menu-card-price">$15.00</span>
+                    </div>
+                    <div class="menu-card-content">
+                        <h3 class="menu-item-title">Pudín de la Casa</h3>
+                        <p class="menu-item-desc">Nuestro pudín clásico horneado. Elige tu ingrediente favorito antes de agregar.</p>
+                        
+                        <div class="product-options-selector">
+                            <label for="pudin-ingredient">Ingrediente:</label>
+                            <select id="pudin-ingredient" class="custom-select">
+                                <option value="Coco">Coco Rallado</option>
+                                <option value="Pasas">Pasas al Ron</option>
+                                <option value="Nueces">Nueces Crujientes</option>
+                                <option value="Almendras">Almendras Fileteadas</option>
+                            </select>
+                        </div>
+                        
+                        <div class="menu-card-footer">
+                            <span class="item-specs"><i class="fa-solid fa-users"></i> 6-8 Porciones</span>
+                            <button class="btn-card-order add-to-cart-btn" id="pudin-add-btn" data-id="pudin" data-name="Pudín de la Casa" data-price="15.00">
+                                <i class="fa-solid fa-plus"></i> Agregar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Flan de Leche -->
+                <div class="menu-card reveal-up" style="animation-delay: 0.4s;">
+                    <div class="menu-card-img-wrapper">
+                        <img src="images/flan_leche.jpg" alt="Flan de Leche" class="menu-card-img">
+                        <span class="menu-card-price">$20.00</span>
+                    </div>
+                    <div class="menu-card-content">
+                        <h3 class="menu-item-title">Flan de Leche</h3>
+                        <p class="menu-item-desc">El flan de leche cubano tradicional. Textura sedosa sin burbujas, bañado generosamente en melao de caramelo oscuro y espeso.</p>
+                        <div class="menu-card-footer">
+                            <span class="item-specs"><i class="fa-solid fa-users"></i> 8-10 Porciones</span>
+                            <button class="btn-card-order add-to-cart-btn" data-id="flan-leche" data-name="Flan de Leche" data-price="20.00">
+                                <i class="fa-solid fa-plus"></i> Agregar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ensalada Fría -->
+                <div class="menu-card reveal-up" style="animation-delay: 0.5s;">
+                    <div class="menu-card-img-wrapper">
+                        <img src="images/ensalada_fria.jpg" alt="Ensalada Fría" class="menu-card-img">
+                        <span class="menu-card-price" id="ensalada-price-tag">$10.00</span>
+                    </div>
+                    <div class="menu-card-content">
+                        <h3 class="menu-item-title">Ensalada Fría Cubana</h3>
+                        <p class="menu-item-desc">La clásica ensalada fría criolla de pasta, jamón, piña, mayonesa casera y un toque secreto de especias. Deliciosa para fiestas.</p>
+                        
+                        <div class="product-options-selector">
+                            <label for="ensalada-size">Tamaño:</label>
+                            <select id="ensalada-size" class="custom-select">
+                                <option value="Mediana" data-price="10.00">Mediana (4-6 porc.) — $10.00</option>
+                                <option value="Grande" data-price="25.00">Grande (12-15 porc.) — $25.00</option>
+                            </select>
+                        </div>
+                        
+                        <div class="menu-card-footer">
+                            <span class="item-specs"><i class="fa-solid fa-users"></i> Eventos</span>
+                            <button class="btn-card-order add-to-cart-btn" id="ensalada-add-btn" data-id="ensalada" data-name="Ensalada Fría (Mediana)" data-price="10.00">
+                                <i class="fa-solid fa-plus"></i> Agregar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section id="testimonios" class="testimonios-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tagline">Comentarios Reales</span>
+                <h2 class="section-title">Lo que dicen nuestros comensales</h2>
+            </div>
+            
+            <div class="testimonios-grid">
+                <div class="testimonio-card">
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p class="testimonio-text">"El Chocoflan es del otro mundo. La humedad del bizcocho y el balance con el caramelo es perfecto, no es hostigoso para nada. Se ha vuelto el favorito de mis celebraciones familiares."</p>
+                    <div class="testimonio-author">
+                        <div class="author-info">
+                            <span class="author-name">Sofía G.</span>
+                            <span class="author-role">Cliente habitual</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonio-card">
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p class="testimonio-text">"El budín de naranja tiene un perfume increíble. Mi casa olía delicioso con solo abrir la caja. Definitivamente volveré a comprar para regalar en estas fiestas."</p>
+                    <div class="testimonio-author">
+                        <div class="author-info">
+                            <span class="author-name">Mateo L.</span>
+                            <span class="author-role">Amante del café</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulario / Contacto / Compra Directa -->
+    <section id="contacto" class="contacto-section">
+        <div class="section-container">
+            <div class="contacto-grid">
+                <div class="contacto-details reveal-left">
+                    <span class="section-tagline">Pide Hoy Mismo</span>
+                    <h2 class="section-title">¿Tienes un antojo o evento especial?</h2>
+                    <p class="section-desc">Completa tu pedido y recíbelo fresco en tu domicilio en un plazo de 24 horas. Para pedidos personalizados de eventos grandes, contáctanos directamente por correo o WhatsApp.</p>
+                    
+                    <div class="contacto-info-items">
+                        <div class="info-item">
+                            <i class="fa-brands fa-whatsapp"></i>
+                            <div>
+                                <h5>WhatsApp Pedidos</h5>
+                                <p>+1 (737) 977-5660</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contacto-form-wrapper reveal-right">
+                    <form id="order-form" class="order-form">
+                        <h3 class="form-title">Haz tu Pedido Directo</h3>
+                        
+                        <div class="form-group">
+                            <label for="order-name">Nombre Completo</label>
+                            <input type="text" id="order-name" required placeholder="Ingresa tu nombre">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="order-phone">Teléfono / WhatsApp</label>
+                            <input type="tel" id="order-phone" required placeholder="Ej. +1 737 977 5660">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="order-address">Dirección de Entrega</label>
+                            <input type="text" id="order-address" required placeholder="Calle, número, colonia y municipio">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="order-items">Postres Seleccionados</label>
+                            <div class="selected-items-summary" id="selected-items-summary">
+                                Tu cesta está vacía. Añade postres del catálogo.
+                            </div>
+                        </div>
+
+                        <div class="form-total" id="form-total-wrapper" style="display: none;">
+                            <span>Total a pagar al recibir:</span>
+                            <span class="total-amount" id="order-total-price">$0.00</span>
+                        </div>
+
+                        <button type="submit" class="btn-primary form-submit-btn" id="submit-order-btn" disabled>
+                            Enviar Pedido por WhatsApp <i class="fa-brands fa-whatsapp"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo-wrapper footer-logo"><img src="images/logo_melao.jpg" alt="Melao" class="logo-img"></a>
+                <p>Repostería casera hecha a mano con insumos orgánicos, amor y sabor cubano.</p>
+            </div>
+            <div class="footer-socials">
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Melao. Todos los derechos reservados. Desarrollado con amor y azúcar.</p>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Sidebar Drawer -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-sidebar-header">
+            <h3>Tu Pedido</h3>
+            <button class="cart-close-btn" id="cart-close-btn" aria-label="Cerrar carrito">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cart-items-container">
+            <!-- Items dynamic -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-subtotal">
+                <span>Subtotal:</span>
+                <span id="cart-subtotal-price">$0.00</span>
+            </div>
+            <a href="#contacto" class="btn-primary checkout-btn" id="cart-checkout-btn">Proceder al checkout</a>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cart-overlay"></div>
+
+    <!-- Script de interactividad -->
+    <script src="app.js"></script>
+</body>
+</html>
